@@ -1,0 +1,8 @@
+# Instalación especial — leer README antes de hacer pip install
+# timesfm debe instalarse desde el repositorio oficial de Google
+
+yfinance
+pandas
+numpy
+torch
+matplotlib
