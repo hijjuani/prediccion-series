@@ -11,6 +11,8 @@ Pipeline de predicción bursátil usando **TimesFM 2.5**, el modelo de fundació
 3. Genera una predicción de largo plazo usando un **loop de forecast encadenado** que supera el límite de horizonte por bloque.
 4. Grafica el histórico, los datos reales del período de test, la predicción y la EMA 200.
 
+![image alt](https://github.com/hijjuani/prediccion-series/blob/d937958acca60fef1e7796fe394a42a5fe8c8812/Example.png)
+
 ---
 
 ## 🧠 Teoría
